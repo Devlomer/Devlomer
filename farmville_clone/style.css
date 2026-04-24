@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #8fbc8f;
+}
+
+#game-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+}
+
+#farm-canvas {
+  border: 2px solid #556b2f;
+  background-color: #556b2f;
+}
+
+#ui-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 200px;
+}
+
+#money-display {
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+#shop h3 {
+  margin-top: 0;
+}
+
+#shop button {
+  width: 100%;
+  padding: 10px;
+  background-color: #90ee90;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#shop button:hover {
+  background-color: #32cd32;
+}
